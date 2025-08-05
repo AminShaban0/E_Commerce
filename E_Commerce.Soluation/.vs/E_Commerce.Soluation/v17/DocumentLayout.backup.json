@@ -1,0 +1,738 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\E_Commerce\\E_Commerce.Soluation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|d:\\e_commerce\\e_commerce.soluation\\application\\feature\\orders\\command\\put\\putorderhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|solutionrelative:application\\feature\\orders\\command\\put\\putorderhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25386841-120D-4DBD-98FA-FEE8B9D757E3}|Domain\\Domain.csproj|d:\\e_commerce\\e_commerce.soluation\\domain\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25386841-120D-4DBD-98FA-FEE8B9D757E3}|Domain\\Domain.csproj|solutionrelative:domain\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|d:\\e_commerce\\e_commerce.soluation\\application\\feature\\orders\\query\\getbyid\\getorderbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|solutionrelative:application\\feature\\orders\\query\\getbyid\\getorderbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|d:\\e_commerce\\e_commerce.soluation\\application\\feature\\orders\\query\\getbyid\\getorderbyiddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|solutionrelative:application\\feature\\orders\\query\\getbyid\\getorderbyiddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|d:\\e_commerce\\e_commerce.soluation\\application\\feature\\customer\\command\\post\\postcustomercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|solutionrelative:application\\feature\\customer\\command\\post\\postcustomercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1F0B380-C107-4D4E-85BE-70699835E6D7}|E_Commerce\\E_Commerce.csproj|d:\\e_commerce\\e_commerce.soluation\\e_commerce\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1F0B380-C107-4D4E-85BE-70699835E6D7}|E_Commerce\\E_Commerce.csproj|solutionrelative:e_commerce\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|d:\\e_commerce\\e_commerce.soluation\\application\\feature\\customer\\command\\post\\postcustomerhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|solutionrelative:application\\feature\\customer\\command\\post\\postcustomerhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1F0B380-C107-4D4E-85BE-70699835E6D7}|E_Commerce\\E_Commerce.csproj|d:\\e_commerce\\e_commerce.soluation\\e_commerce\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1F0B380-C107-4D4E-85BE-70699835E6D7}|E_Commerce\\E_Commerce.csproj|solutionrelative:e_commerce\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25386841-120D-4DBD-98FA-FEE8B9D757E3}|Domain\\Domain.csproj|d:\\e_commerce\\e_commerce.soluation\\domain\\models\\orderproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25386841-120D-4DBD-98FA-FEE8B9D757E3}|Domain\\Domain.csproj|solutionrelative:domain\\models\\orderproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56D07E99-C179-4A88-9723-A1637788D8DA}|Infrastrucure\\Infrastrucure.csproj|d:\\e_commerce\\e_commerce.soluation\\infrastrucure\\repository\\grepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56D07E99-C179-4A88-9723-A1637788D8DA}|Infrastrucure\\Infrastrucure.csproj|solutionrelative:infrastrucure\\repository\\grepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56D07E99-C179-4A88-9723-A1637788D8DA}|Infrastrucure\\Infrastrucure.csproj|d:\\e_commerce\\e_commerce.soluation\\infrastrucure\\repository\\igrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56D07E99-C179-4A88-9723-A1637788D8DA}|Infrastrucure\\Infrastrucure.csproj|solutionrelative:infrastrucure\\repository\\igrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|d:\\e_commerce\\e_commerce.soluation\\application\\feature\\orders\\command\\put\\putordercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|solutionrelative:application\\feature\\orders\\command\\put\\putordercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|d:\\e_commerce\\e_commerce.soluation\\application\\feature\\orders\\query\\getbyid\\getorderbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|solutionrelative:application\\feature\\orders\\query\\getbyid\\getorderbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|d:\\e_commerce\\e_commerce.soluation\\application\\feature\\orders\\validation\\postordercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|solutionrelative:application\\feature\\orders\\validation\\postordercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56D07E99-C179-4A88-9723-A1637788D8DA}|Infrastrucure\\Infrastrucure.csproj|d:\\e_commerce\\e_commerce.soluation\\infrastrucure\\context\\contextdataseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56D07E99-C179-4A88-9723-A1637788D8DA}|Infrastrucure\\Infrastrucure.csproj|solutionrelative:infrastrucure\\context\\contextdataseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1F0B380-C107-4D4E-85BE-70699835E6D7}|E_Commerce\\E_Commerce.csproj|d:\\e_commerce\\e_commerce.soluation\\e_commerce\\seeddata\\productseeddata.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E1F0B380-C107-4D4E-85BE-70699835E6D7}|E_Commerce\\E_Commerce.csproj|solutionrelative:e_commerce\\seeddata\\productseeddata.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25386841-120D-4DBD-98FA-FEE8B9D757E3}|Domain\\Domain.csproj|d:\\e_commerce\\e_commerce.soluation\\domain\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25386841-120D-4DBD-98FA-FEE8B9D757E3}|Domain\\Domain.csproj|solutionrelative:domain\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1F0B380-C107-4D4E-85BE-70699835E6D7}|E_Commerce\\E_Commerce.csproj|d:\\e_commerce\\e_commerce.soluation\\e_commerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1F0B380-C107-4D4E-85BE-70699835E6D7}|E_Commerce\\E_Commerce.csproj|solutionrelative:e_commerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1F0B380-C107-4D4E-85BE-70699835E6D7}|E_Commerce\\E_Commerce.csproj|d:\\e_commerce\\e_commerce.soluation\\e_commerce\\e_commerce.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E1F0B380-C107-4D4E-85BE-70699835E6D7}|E_Commerce\\E_Commerce.csproj|solutionrelative:e_commerce\\e_commerce.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|d:\\e_commerce\\e_commerce.soluation\\application\\feature\\orders\\command\\post\\postorderhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|solutionrelative:application\\feature\\orders\\command\\post\\postorderhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|d:\\e_commerce\\e_commerce.soluation\\application\\feature\\orders\\command\\post\\postordercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|solutionrelative:application\\feature\\orders\\command\\post\\postordercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|d:\\e_commerce\\e_commerce.soluation\\application\\feature\\customer\\query\\getbyid\\getcustomerbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|solutionrelative:application\\feature\\customer\\query\\getbyid\\getcustomerbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|d:\\e_commerce\\e_commerce.soluation\\application\\feature\\customer\\query\\getbyid\\getcustomerbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|solutionrelative:application\\feature\\customer\\query\\getbyid\\getcustomerbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|d:\\e_commerce\\e_commerce.soluation\\application\\feature\\customer\\query\\getbyid\\getcustomerbyiddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|solutionrelative:application\\feature\\customer\\query\\getbyid\\getcustomerbyiddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|d:\\e_commerce\\e_commerce.soluation\\application\\feature\\customer\\validation\\postcustomercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|solutionrelative:application\\feature\\customer\\validation\\postcustomercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|d:\\e_commerce\\e_commerce.soluation\\application\\feature\\customer\\query\\getall\\getallcustomerhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|solutionrelative:application\\feature\\customer\\query\\getall\\getallcustomerhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|d:\\e_commerce\\e_commerce.soluation\\application\\application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|solutionrelative:application\\application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56D07E99-C179-4A88-9723-A1637788D8DA}|Infrastrucure\\Infrastrucure.csproj|d:\\e_commerce\\e_commerce.soluation\\infrastrucure\\responsedto\\responseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56D07E99-C179-4A88-9723-A1637788D8DA}|Infrastrucure\\Infrastrucure.csproj|solutionrelative:infrastrucure\\responsedto\\responseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25386841-120D-4DBD-98FA-FEE8B9D757E3}|Domain\\Domain.csproj|d:\\e_commerce\\e_commerce.soluation\\domain\\utilities\\enums\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25386841-120D-4DBD-98FA-FEE8B9D757E3}|Domain\\Domain.csproj|solutionrelative:domain\\utilities\\enums\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|d:\\e_commerce\\e_commerce.soluation\\application\\feature\\customer\\query\\getall\\getallcustomerquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|solutionrelative:application\\feature\\customer\\query\\getall\\getallcustomerquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|d:\\e_commerce\\e_commerce.soluation\\application\\feature\\customer\\query\\getall\\getallcustomerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BEF8F1C-7EC9-4E11-961E-CEDD63C33030}|Application\\Application.csproj|solutionrelative:application\\feature\\customer\\query\\getall\\getallcustomerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\E_Commerce\\E_Commerce.Soluation\\Infrastrucure\\Migrations\\20250804114508_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Infrastrucure\\Migrations\\20250804114508_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25386841-120D-4DBD-98FA-FEE8B9D757E3}|Domain\\Domain.csproj|d:\\e_commerce\\e_commerce.soluation\\domain\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25386841-120D-4DBD-98FA-FEE8B9D757E3}|Domain\\Domain.csproj|solutionrelative:domain\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56D07E99-C179-4A88-9723-A1637788D8DA}|Infrastrucure\\Infrastrucure.csproj|d:\\e_commerce\\e_commerce.soluation\\infrastrucure\\unitofwork\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56D07E99-C179-4A88-9723-A1637788D8DA}|Infrastrucure\\Infrastrucure.csproj|solutionrelative:infrastrucure\\unitofwork\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56D07E99-C179-4A88-9723-A1637788D8DA}|Infrastrucure\\Infrastrucure.csproj|d:\\e_commerce\\e_commerce.soluation\\infrastrucure\\unitofwork\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56D07E99-C179-4A88-9723-A1637788D8DA}|Infrastrucure\\Infrastrucure.csproj|solutionrelative:infrastrucure\\unitofwork\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\E_Commerce\\E_Commerce.Soluation\\Infrastrucure\\Migrations\\20250804112529_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Infrastrucure\\Migrations\\20250804112529_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25386841-120D-4DBD-98FA-FEE8B9D757E3}|Domain\\Domain.csproj|d:\\e_commerce\\e_commerce.soluation\\domain\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25386841-120D-4DBD-98FA-FEE8B9D757E3}|Domain\\Domain.csproj|solutionrelative:domain\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\E_Commerce\\E_Commerce.Soluation\\Infrastrucure\\Migrations\\20250804112342_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Infrastrucure\\Migrations\\20250804112342_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1F0B380-C107-4D4E-85BE-70699835E6D7}|E_Commerce\\E_Commerce.csproj|d:\\e_commerce\\e_commerce.soluation\\e_commerce\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E1F0B380-C107-4D4E-85BE-70699835E6D7}|E_Commerce\\E_Commerce.csproj|solutionrelative:e_commerce\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\E_Commerce\\E_Commerce.Soluation\\Infrastrucure\\Migrations\\20250804103420_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Infrastrucure\\Migrations\\20250804103420_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56D07E99-C179-4A88-9723-A1637788D8DA}|Infrastrucure\\Infrastrucure.csproj|d:\\e_commerce\\e_commerce.soluation\\infrastrucure\\context\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56D07E99-C179-4A88-9723-A1637788D8DA}|Infrastrucure\\Infrastrucure.csproj|solutionrelative:infrastrucure\\context\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56D07E99-C179-4A88-9723-A1637788D8DA}|Infrastrucure\\Infrastrucure.csproj|d:\\e_commerce\\e_commerce.soluation\\infrastrucure\\configrations\\orderproductconfigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56D07E99-C179-4A88-9723-A1637788D8DA}|Infrastrucure\\Infrastrucure.csproj|solutionrelative:infrastrucure\\configrations\\orderproductconfigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PutOrderCommand.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Orders\\Command\\Put\\PutOrderCommand.cs",
+              "RelativeDocumentMoniker": "Application\\Feature\\Orders\\Command\\Put\\PutOrderCommand.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Orders\\Command\\Put\\PutOrderCommand.cs",
+              "RelativeToolTip": "Application\\Feature\\Orders\\Command\\Put\\PutOrderCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T00:54:41.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\E_Commerce\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "E_Commerce\\Controllers\\CustomerController.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\E_Commerce\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "E_Commerce\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAIwBwAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T22:47:02.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PostCustomerHandler.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Customer\\Command\\Post\\PostCustomerHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Feature\\Customer\\Command\\Post\\PostCustomerHandler.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Customer\\Command\\Post\\PostCustomerHandler.cs",
+              "RelativeToolTip": "Application\\Feature\\Customer\\Command\\Post\\PostCustomerHandler.cs",
+              "ViewState": "AgIAAA8AAAAAmpmZmZnpvxgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T12:03:00.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PostCustomerCommand.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Customer\\Command\\Post\\PostCustomerCommand.cs",
+              "RelativeDocumentMoniker": "Application\\Feature\\Customer\\Command\\Post\\PostCustomerCommand.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Customer\\Command\\Post\\PostCustomerCommand.cs",
+              "RelativeToolTip": "Application\\Feature\\Customer\\Command\\Post\\PostCustomerCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:46:18.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GetOrderByIdHandler.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Orders\\Query\\GetById\\GetOrderByIdHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Feature\\Orders\\Query\\GetById\\GetOrderByIdHandler.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Orders\\Query\\GetById\\GetOrderByIdHandler.cs",
+              "RelativeToolTip": "Application\\Feature\\Orders\\Query\\GetById\\GetOrderByIdHandler.cs",
+              "ViewState": "AgIAABYAAACAZmZmZmYswCUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T00:40:35.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PutOrderHandler.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Orders\\Command\\Put\\PutOrderHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Feature\\Orders\\Command\\Put\\PutOrderHandler.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Orders\\Command\\Put\\PutOrderHandler.cs",
+              "RelativeToolTip": "Application\\Feature\\Orders\\Command\\Put\\PutOrderHandler.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAqwBIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T00:56:06.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\E_Commerce\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "E_Commerce\\Controllers\\OrderController.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\E_Commerce\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "E_Commerce\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAUwCUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T00:10:40.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Domain\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\Order.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Domain\\Models\\Order.cs",
+              "RelativeToolTip": "Domain\\Models\\Order.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAiwA8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T09:41:56.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GetOrderByIdDto.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Orders\\Query\\GetById\\GetOrderByIdDto.cs",
+              "RelativeDocumentMoniker": "Application\\Feature\\Orders\\Query\\GetById\\GetOrderByIdDto.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Orders\\Query\\GetById\\GetOrderByIdDto.cs",
+              "RelativeToolTip": "Application\\Feature\\Orders\\Query\\GetById\\GetOrderByIdDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T00:37:49.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IGRepository.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Infrastrucure\\Repository\\IGRepository.cs",
+              "RelativeDocumentMoniker": "Infrastrucure\\Repository\\IGRepository.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Infrastrucure\\Repository\\IGRepository.cs",
+              "RelativeToolTip": "Infrastrucure\\Repository\\IGRepository.cs",
+              "ViewState": "AgIAAAoAAACAZmZmZmYgwBkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:14:35.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GRepository.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Infrastrucure\\Repository\\GRepository.cs",
+              "RelativeDocumentMoniker": "Infrastrucure\\Repository\\GRepository.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Infrastrucure\\Repository\\GRepository.cs",
+              "RelativeToolTip": "Infrastrucure\\Repository\\GRepository.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAIAwwFMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:15:59.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrderProduct.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Domain\\Models\\OrderProduct.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\OrderProduct.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Domain\\Models\\OrderProduct.cs",
+              "RelativeToolTip": "Domain\\Models\\OrderProduct.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAcwA8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T09:42:26.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\E_Commerce\\Program.cs",
+              "RelativeDocumentMoniker": "E_Commerce\\Program.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\E_Commerce\\Program.cs",
+              "RelativeToolTip": "E_Commerce\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAkJmZmZnZvy4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T10:17:59.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Domain\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\Product.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Domain\\Models\\Product.cs",
+              "RelativeToolTip": "Domain\\Models\\Product.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAApwA4AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T09:41:05.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ContextDataSeed.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Infrastrucure\\Context\\ContextDataSeed.cs",
+              "RelativeDocumentMoniker": "Infrastrucure\\Context\\ContextDataSeed.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Infrastrucure\\Context\\ContextDataSeed.cs",
+              "RelativeToolTip": "Infrastrucure\\Context\\ContextDataSeed.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwB0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T00:17:23.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GetOrderByIdQuery.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Orders\\Query\\GetById\\GetOrderByIdQuery.cs",
+              "RelativeDocumentMoniker": "Application\\Feature\\Orders\\Query\\GetById\\GetOrderByIdQuery.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Orders\\Query\\GetById\\GetOrderByIdQuery.cs",
+              "RelativeToolTip": "Application\\Feature\\Orders\\Query\\GetById\\GetOrderByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T00:40:01.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PostOrderCommandValidator.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Orders\\Validation\\PostOrderCommandValidator.cs",
+              "RelativeDocumentMoniker": "Application\\Feature\\Orders\\Validation\\PostOrderCommandValidator.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Orders\\Validation\\PostOrderCommandValidator.cs",
+              "RelativeToolTip": "Application\\Feature\\Orders\\Validation\\PostOrderCommandValidator.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAkwBYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T23:53:16.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductSeedData.json",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\E_Commerce\\SeedData\\ProductSeedData.json",
+              "RelativeDocumentMoniker": "E_Commerce\\SeedData\\ProductSeedData.json",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\E_Commerce\\SeedData\\ProductSeedData.json",
+              "RelativeToolTip": "E_Commerce\\SeedData\\ProductSeedData.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-05T00:12:42.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PostOrderHandler.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Orders\\Command\\Post\\PostOrderHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Feature\\Orders\\Command\\Post\\PostOrderHandler.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Orders\\Command\\Post\\PostOrderHandler.cs",
+              "RelativeToolTip": "Application\\Feature\\Orders\\Command\\Post\\PostOrderHandler.cs",
+              "ViewState": "AgIAAAoAAAAAmpmZmZn5v1AAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T23:51:55.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PostOrderCommand.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Orders\\Command\\Post\\PostOrderCommand.cs",
+              "RelativeDocumentMoniker": "Application\\Feature\\Orders\\Command\\Post\\PostOrderCommand.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Orders\\Command\\Post\\PostOrderCommand.cs",
+              "RelativeToolTip": "Application\\Feature\\Orders\\Command\\Post\\PostOrderCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T23:50:25.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "E_Commerce",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\E_Commerce\\E_Commerce.csproj",
+              "RelativeDocumentMoniker": "E_Commerce\\E_Commerce.csproj",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\E_Commerce\\E_Commerce.csproj",
+              "RelativeToolTip": "E_Commerce\\E_Commerce.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-04T12:35:46.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GetCustomerByIdHandler.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Customer\\Query\\GetById\\GetCustomerByIdHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Feature\\Customer\\Query\\GetById\\GetCustomerByIdHandler.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Customer\\Query\\GetById\\GetCustomerByIdHandler.cs",
+              "RelativeToolTip": "Application\\Feature\\Customer\\Query\\GetById\\GetCustomerByIdHandler.cs",
+              "ViewState": "AgIAAAIAAADQzMzMzMwgwBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T23:37:04.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "GetCustomerByIdQuery.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Customer\\Query\\GetById\\GetCustomerByIdQuery.cs",
+              "RelativeDocumentMoniker": "Application\\Feature\\Customer\\Query\\GetById\\GetCustomerByIdQuery.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Customer\\Query\\GetById\\GetCustomerByIdQuery.cs",
+              "RelativeToolTip": "Application\\Feature\\Customer\\Query\\GetById\\GetCustomerByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T23:36:18.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "GetCustomerByIdDto.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Customer\\Query\\GetById\\GetCustomerByIdDto.cs",
+              "RelativeDocumentMoniker": "Application\\Feature\\Customer\\Query\\GetById\\GetCustomerByIdDto.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Customer\\Query\\GetById\\GetCustomerByIdDto.cs",
+              "RelativeToolTip": "Application\\Feature\\Customer\\Query\\GetById\\GetCustomerByIdDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T23:35:34.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PostCustomerCommandValidator.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Customer\\Validation\\PostCustomerCommandValidator.cs",
+              "RelativeDocumentMoniker": "Application\\Feature\\Customer\\Validation\\PostCustomerCommandValidator.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Customer\\Validation\\PostCustomerCommandValidator.cs",
+              "RelativeToolTip": "Application\\Feature\\Customer\\Validation\\PostCustomerCommandValidator.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAcwCIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T12:24:25.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "GetAllCustomerHandler.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Customer\\Query\\GetAll\\GetAllCustomerHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Feature\\Customer\\Query\\GetAll\\GetAllCustomerHandler.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Customer\\Query\\GetAll\\GetAllCustomerHandler.cs",
+              "RelativeToolTip": "Application\\Feature\\Customer\\Query\\GetAll\\GetAllCustomerHandler.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA7wCAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:09:11.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Application",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Application.csproj",
+              "RelativeDocumentMoniker": "Application\\Application.csproj",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Application.csproj",
+              "RelativeToolTip": "Application\\Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-04T23:02:27.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ResponseViewModel.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Infrastrucure\\ResponseDto\\ResponseViewModel.cs",
+              "RelativeDocumentMoniker": "Infrastrucure\\ResponseDto\\ResponseViewModel.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Infrastrucure\\ResponseDto\\ResponseViewModel.cs",
+              "RelativeToolTip": "Infrastrucure\\ResponseDto\\ResponseViewModel.cs",
+              "ViewState": "AgIAAA8AAAAAODMzMzPjvxMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T10:58:22.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Domain\\Utilities\\Enums\\Enums.cs",
+              "RelativeDocumentMoniker": "Domain\\Utilities\\Enums\\Enums.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Domain\\Utilities\\Enums\\Enums.cs",
+              "RelativeToolTip": "Domain\\Utilities\\Enums\\Enums.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T09:44:31.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "20250804114508_Initial.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Infrastrucure\\Migrations\\20250804114508_Initial.cs",
+              "RelativeDocumentMoniker": "Infrastrucure\\Migrations\\20250804114508_Initial.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Infrastrucure\\Migrations\\20250804114508_Initial.cs",
+              "RelativeToolTip": "Infrastrucure\\Migrations\\20250804114508_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:45:08.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "GetAllCustomerQuery.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Customer\\Query\\GetAll\\GetAllCustomerQuery.cs",
+              "RelativeDocumentMoniker": "Application\\Feature\\Customer\\Query\\GetAll\\GetAllCustomerQuery.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Customer\\Query\\GetAll\\GetAllCustomerQuery.cs",
+              "RelativeToolTip": "Application\\Feature\\Customer\\Query\\GetAll\\GetAllCustomerQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:03:30.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Infrastrucure\\UnitOfWork\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "Infrastrucure\\UnitOfWork\\UnitOfWork.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Infrastrucure\\UnitOfWork\\UnitOfWork.cs",
+              "RelativeToolTip": "Infrastrucure\\UnitOfWork\\UnitOfWork.cs",
+              "ViewState": "AgIAAA8AAAAAAQAAAAAAwCIAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:27:36.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "GetAllCustomerDto.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Customer\\Query\\GetAll\\GetAllCustomerDto.cs",
+              "RelativeDocumentMoniker": "Application\\Feature\\Customer\\Query\\GetAll\\GetAllCustomerDto.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Application\\Feature\\Customer\\Query\\GetAll\\GetAllCustomerDto.cs",
+              "RelativeToolTip": "Application\\Feature\\Customer\\Query\\GetAll\\GetAllCustomerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:08:10.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Infrastrucure\\UnitOfWork\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "Infrastrucure\\UnitOfWork\\IUnitOfWork.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Infrastrucure\\UnitOfWork\\IUnitOfWork.cs",
+              "RelativeToolTip": "Infrastrucure\\UnitOfWork\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:26:48.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Domain\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\Customer.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Domain\\Models\\Customer.cs",
+              "RelativeToolTip": "Domain\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T09:41:31.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "20250804112529_Initial.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Infrastrucure\\Migrations\\20250804112529_Initial.cs",
+              "RelativeDocumentMoniker": "Infrastrucure\\Migrations\\20250804112529_Initial.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Infrastrucure\\Migrations\\20250804112529_Initial.cs",
+              "RelativeToolTip": "Infrastrucure\\Migrations\\20250804112529_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:25:30.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "20250804112342_Initial.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Infrastrucure\\Migrations\\20250804112342_Initial.cs",
+              "RelativeDocumentMoniker": "Infrastrucure\\Migrations\\20250804112342_Initial.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Infrastrucure\\Migrations\\20250804112342_Initial.cs",
+              "RelativeToolTip": "Infrastrucure\\Migrations\\20250804112342_Initial.cs",
+              "ViewState": "AgIAAAoAAACAZmZmZmYswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:23:43.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Domain\\Models\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\BaseEntity.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Domain\\Models\\BaseEntity.cs",
+              "RelativeToolTip": "Domain\\Models\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T09:55:46.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "20250804103420_Initial.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Infrastrucure\\Migrations\\20250804103420_Initial.cs",
+              "RelativeDocumentMoniker": "Infrastrucure\\Migrations\\20250804103420_Initial.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Infrastrucure\\Migrations\\20250804103420_Initial.cs",
+              "RelativeToolTip": "Infrastrucure\\Migrations\\20250804103420_Initial.cs",
+              "ViewState": "AgIAAFoAAAAAODMzMzPjvz0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T10:34:21.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\E_Commerce\\appsettings.json",
+              "RelativeDocumentMoniker": "E_Commerce\\appsettings.json",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\E_Commerce\\appsettings.json",
+              "RelativeToolTip": "E_Commerce\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-04T10:19:05.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "DBContext.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Infrastrucure\\Context\\DBContext.cs",
+              "RelativeDocumentMoniker": "Infrastrucure\\Context\\DBContext.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Infrastrucure\\Context\\DBContext.cs",
+              "RelativeToolTip": "Infrastrucure\\Context\\DBContext.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAuwBcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T09:58:36.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "OrderProductConfigration.cs",
+              "DocumentMoniker": "D:\\E_Commerce\\E_Commerce.Soluation\\Infrastrucure\\Configrations\\OrderProductConfigration.cs",
+              "RelativeDocumentMoniker": "Infrastrucure\\Configrations\\OrderProductConfigration.cs",
+              "ToolTip": "D:\\E_Commerce\\E_Commerce.Soluation\\Infrastrucure\\Configrations\\OrderProductConfigration.cs",
+              "RelativeToolTip": "Infrastrucure\\Configrations\\OrderProductConfigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T10:11:41.651Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

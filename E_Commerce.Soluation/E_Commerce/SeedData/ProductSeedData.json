@@ -1,0 +1,23 @@
+[
+  {
+
+    "Name": "Laptop",
+    "Description": "High performance laptop for work and gaming.",
+    "Price": 1500.0,
+    "Stock": 10
+  },
+  {
+
+    "Name": "Wireless Mouse",
+    "Description": "Ergonomic wireless mouse with long battery life.",
+    "Price": 25.5,
+    "Stock": 50
+  },
+  {
+
+    "Name": "Monitor",
+    "Description": "24-inch Full HD monitor with vibrant colors.",
+    "Price": 180.75,
+    "Stock": 20
+  }
+]

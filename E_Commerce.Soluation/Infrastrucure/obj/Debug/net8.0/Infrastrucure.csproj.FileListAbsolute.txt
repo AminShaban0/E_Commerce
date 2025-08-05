@@ -1,0 +1,17 @@
+D:\E_Commerce\E_Commerce.Soluation\Infrastrucure\bin\Debug\net8.0\Infrastrucure.deps.json
+D:\E_Commerce\E_Commerce.Soluation\Infrastrucure\bin\Debug\net8.0\Infrastrucure.runtimeconfig.json
+D:\E_Commerce\E_Commerce.Soluation\Infrastrucure\bin\Debug\net8.0\Infrastrucure.dll
+D:\E_Commerce\E_Commerce.Soluation\Infrastrucure\bin\Debug\net8.0\Infrastrucure.pdb
+D:\E_Commerce\E_Commerce.Soluation\Infrastrucure\bin\Debug\net8.0\Domain.dll
+D:\E_Commerce\E_Commerce.Soluation\Infrastrucure\bin\Debug\net8.0\Domain.pdb
+D:\E_Commerce\E_Commerce.Soluation\Infrastrucure\obj\Debug\net8.0\Infrastrucure.csproj.AssemblyReference.cache
+D:\E_Commerce\E_Commerce.Soluation\Infrastrucure\obj\Debug\net8.0\Infrastrucure.GeneratedMSBuildEditorConfig.editorconfig
+D:\E_Commerce\E_Commerce.Soluation\Infrastrucure\obj\Debug\net8.0\Infrastrucure.AssemblyInfoInputs.cache
+D:\E_Commerce\E_Commerce.Soluation\Infrastrucure\obj\Debug\net8.0\Infrastrucure.AssemblyInfo.cs
+D:\E_Commerce\E_Commerce.Soluation\Infrastrucure\obj\Debug\net8.0\Infrastrucure.csproj.CoreCompileInputs.cache
+D:\E_Commerce\E_Commerce.Soluation\Infrastrucure\obj\Debug\net8.0\Infrastr.5B715DA1.Up2Date
+D:\E_Commerce\E_Commerce.Soluation\Infrastrucure\obj\Debug\net8.0\Infrastrucure.dll
+D:\E_Commerce\E_Commerce.Soluation\Infrastrucure\obj\Debug\net8.0\refint\Infrastrucure.dll
+D:\E_Commerce\E_Commerce.Soluation\Infrastrucure\obj\Debug\net8.0\Infrastrucure.pdb
+D:\E_Commerce\E_Commerce.Soluation\Infrastrucure\obj\Debug\net8.0\Infrastrucure.genruntimeconfig.cache
+D:\E_Commerce\E_Commerce.Soluation\Infrastrucure\obj\Debug\net8.0\ref\Infrastrucure.dll
